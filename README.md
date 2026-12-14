@@ -2,16 +2,21 @@
   <img src="brand/lumi-portfolio-bordered.svg" alt="Lumi Lee logo" width="420">
 </p>
 
-# Lumi Lee: portfolio
+<p align="center">
+  The portfolio of Lumi Lee: projects, experience, skills, resume and contact details.
+</p>
 
-Personal portfolio website: projects, experience, skills and contact details.
+<p align="center">
+  <a href="https://lumileexy.netlify.app"><b>Visit the website →</b></a>
+</p>
 
-- `index.html`: the portfolio
-- `play.html`: the interactive cheer-mat version
-- `shots/`: app screenshots
-- `Lumi_Lee_Resume.pdf`: resume
-- `brand/`: logo files (SVG)
+---
 
-Plain HTML and CSS, no build step. Every push to `main` redeploys the site on Netlify.
+## How to use
 
-Live at [lumileexy.netlify.app](https://lumileexy.netlify.app)
+1. **Open** [lumileexy.netlify.app](https://lumileexy.netlify.app) on a computer or phone.
+2. **Scroll down** to see the projects, experience and skills.
+3. **Play with the stars:** move your cursor through them, or swirl and shake your phone, and watch them find their way home.
+4. **Get in touch** from the contact section at the bottom, or download the resume.
+
+Prefer something playful? Try the [cheer-mat version](https://lumileexy.netlify.app/play.html) of the portfolio.
