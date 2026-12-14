@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lumileexy.netlify.app/sitemap.xml
